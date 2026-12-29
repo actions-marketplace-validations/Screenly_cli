@@ -48,7 +48,7 @@ strum_macros = "0.28"
 thiserror = "2.0.12"
 tokio = { version = "1.32.0", features = ["rt-multi-thread", "macros"] }
 walkdir = "2.3.3"
-warp = "0.3"
+warp = "0.4"
 
 # MCP server dependencies
 rmcp = { version = "2.1", default-features = false, features = ["macros", "server", "schemars", "transport-io"] }
